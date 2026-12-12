@@ -3,7 +3,6 @@ package com.PK.FluxPay.merchant.entity;
 import com.PK.FluxPay.common.enums.BusinessType;
 import com.PK.FluxPay.common.enums.MerchantStatus;
 import jakarta.persistence.*;
-import sun.jvm.hotspot.debugger.cdbg.EnumType;
 
 import java.util.UUID;
 
@@ -26,7 +25,7 @@ public class Merchant {
     private String contactNumber;
 
     @Column(length = 50)
-    @Enumerated(EnumTypeype.String;
+    @Enumerated(EnumType.STRING)
     private BusinessType businessType;
 
     @Column(length = 100)
@@ -36,6 +35,7 @@ public class Merchant {
     private String websiteUrl;
 
     @Column(length = 200,nullable = false)
+    @Enumerated(EnumType.STRING)
     private MerchantStatus merchantStatus;
 
     @Column(length = 20)
