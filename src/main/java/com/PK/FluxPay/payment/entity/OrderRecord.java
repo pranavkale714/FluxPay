@@ -1,14 +1,11 @@
-package com.PK.FluxPay.payment;
+package com.PK.FluxPay.payment.entity;
 
 import com.PK.FluxPay.common.entity.Money;
 import com.PK.FluxPay.common.enums.OrderStatus;
-import com.PK.FluxPay.common.enums.UserRole;
 import jakarta.persistence.*;
 import org.hibernate.annotations.JdbcTypeCode;
 import org.hibernate.type.SqlTypes;
 
-import javax.lang.model.element.Name;
-import java.sql.Types;
 import java.time.LocalDateTime;
 import java.util.Map;
 import java.util.UUID;
